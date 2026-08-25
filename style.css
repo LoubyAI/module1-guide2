@@ -8,11 +8,9 @@
 
 body {
     background-color: #f9fcfb; 
-    min-height: 100vh;
-    max-width: 1440px;
-    align-items: center;
-    text-align: center;
-    display: grid;
+    height: 100vh;
+    justify-items: center;
+    align-items: start;
 
 }
 
@@ -20,17 +18,15 @@ body {
 main {
     position: relative;
     overflow: hidden;
-
-    width: 100%;
-    min-height: 100vh;
-
+    width: 210mm;
+    height: 297mm;
     background-color: #f4e8f6;
-
     display: grid;
     grid-template-columns: 50% 50%;
     align-items: stretch;
-
     text-align: center;
+    transform: scale(0.7);
+    transform-origin: top center;
 }
 
 
@@ -43,14 +39,11 @@ main img {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: 76% center; /*færir mynd left,center, right í %*/
     display: block;
 }
 
-    @media (max-width: 700px) {
-    main {
-        grid-template-columns: 45% 55%;
-    }
-}
+
 
   main img {
     width: 100%;
